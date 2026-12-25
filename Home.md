@@ -7,8 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [modules/aws/s3-bucket](/terraform-module-releaser-sandbox/wiki-2/wiki/modules∕aws∕s3‒bucket) | v1.0.0 |
-| [modules/kms](/terraform-module-releaser-sandbox/wiki-2/wiki/modules∕kms) | v1.0.0 |
+| [modules/aws/s3-bucket](/terraform-module-releaser-sandbox/wiki-2/wiki/modules∕aws∕s3‒bucket) | v1.1.0 |
 
 ## How to Use
 
